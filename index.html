@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RUTA DE LA INVESTIGACIÓN CIENTÍFICA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; color: #334155; }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+        .executive-card { 
+            background: white; 
+            border: 1px solid #e2e8f0; 
+            transition: all 0.3s ease;
+        }
+        .executive-card:hover { 
+            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.1); 
+            border-color: #94a3b8;
+        }
+        .section-number {
+            font-feature-settings: "tnum";
+            font-variant-numeric: tabular-nums;
+        }
+        .btn-executive {
+            transition: all 0.2s;
+        }
+        .btn-executive:hover {
+            transform: translateX(4px);
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col">
+
+    <!-- Top Bar -->
+    <div class="bg-slate-900 text-slate-300 py-2 px-6 text-xs tracking-widest uppercase border-b border-slate-700 flex justify-between items-center">
+        <span>Metodología de la Investigación</span>
+        <span>Revisión 2.0</span>
+    </div>
+
+    <!-- Header Section -->
+    <header class="bg-white border-b border-slate-200 shadow-sm sticky top-0 z-50">
+        <div class="max-w-5xl mx-auto px-6 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div>
+                <h1 class="text-2xl md:text-3xl font-bold text-slate-900 tracking-tight uppercase">
+                    Ruta de la Investigación <span class="text-blue-800">Científica</span>
+                </h1>
+                <p class="text-slate-500 text-sm mt-1">Marco conceptual para el desarrollo de tesis y artículos académicos</p>
+            </div>
+            <div class="flex gap-3">
+                 <a href="https://apiperiodico.jalisco.gob.mx/api/sites/periodicooficial.jalisco.gob.mx/files/metodologia_de_la_investigacion_-_roberto_hernandez_sampieri.pdf" target="_blank" class="text-xs bg-slate-800 hover:bg-slate-700 text-white px-5 py-2.5 rounded shadow-sm transition-colors uppercase tracking-wider font-semibold flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                    Libro Sampieri (PDF)
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-12 flex-grow">
+        
+        <!-- Fase 1: Diagnóstico -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+            
+            <!-- 1. Introducción y Antecedentes -->
+            <div class="executive-card p-8 relative overflow-hidden group">
+                <div class="absolute top-0 left-0 w-1 h-full bg-blue-800 transition-all group-hover:w-2"></div>
+                <div class="flex justify-between items-start mb-6">
+                    <h3 class="text-xl font-bold text-slate-800 pr-8">1. INTRODUCCIÓN Y ANTECEDENTES</h3>
+                    <span class="text-4xl font-bold text-slate-100 section-number absolute right-4 top-4 select-none">01</span>
+                </div>
+                
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 text-justify">
+                    Constituye la fase de contextualización. Se establece el marco temporal y espacial del fenómeno. Los antecedentes narran la evolución histórica previa a la intervención del investigador.
+                </p>
+
+                <div class="bg-slate-50 p-4 border-l-2 border-slate-300 mb-6">
+                    <p class="text-xs font-bold text-slate-500 uppercase mb-1">Pregunta Rectora</p>
+                    <p class="text-slate-800 italic font-serif">"¿Cuál es el contexto histórico y el estado actual del conocimiento?"</p>
+                </div>
+
+                <a href="https://sectorpublico.softplan.com.br/blog/investigacion-juridica/" target="_blank" class="inline-flex items-center text-xs font-bold text-blue-800 uppercase tracking-wider btn-executive group-hover:text-blue-600">
+                    Consultar Fuente Metodológica
+                    <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                </a>
+            </div>
+
+            <!-- 2. Situación Problemática -->
+            <div class="executive-card p-8 relative overflow-hidden group">
+                <div class="absolute top-0 left-0 w-1 h-full bg-amber-600 transition-all group-hover:w-2"></div>
+                <div class="flex justify-between items-start mb-6">
+                    <h3 class="text-xl font-bold text-slate-800 pr-8">2. SITUACIÓN PROBLEMÁTICA</h3>
+                    <span class="text-4xl font-bold text-slate-100 section-number absolute right-4 top-4 select-none">02</span>
+                </div>
+                
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 text-justify">
+                    Descripción objetiva de la realidad observable. Se detallan las carencias, contradicciones o síntomas negativos del fenómeno antes de su formulación científica.
+                </p>
+
+                <div class="bg-amber-50 p-4 border-l-2 border-amber-300 mb-6">
+                    <p class="text-xs font-bold text-amber-800 uppercase mb-1">Analogía</p>
+                    <p class="text-slate-800 italic font-serif">"Sintomatología clínica previa al diagnóstico formal."</p>
+                </div>
+
+                <a href="https://peru.unir.net/revista/derecho/problema-investigacion/" target="_blank" class="inline-flex items-center text-xs font-bold text-amber-700 uppercase tracking-wider btn-executive group-hover:text-amber-600">
+                    Guía de Identificación
+                    <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                </a>
+            </div>
+        </div>
+
+        <!-- Fase 2: Análisis Comparativo -->
+        <div class="mb-12">
+            <div class="bg-slate-900 rounded-sm p-8 md:p-10 shadow-xl text-white relative overflow-hidden">
+                <!-- Background pattern -->
+                <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#cbd5e1 1px, transparent 1px); background-size: 20px 20px;"></div>
+                
+                <div class="relative z-10 border-b border-slate-700 pb-6 mb-8 text-center">
+                    <h2 class="text-2xl font-serif text-white tracking-wide">ANÁLISIS COMPARATIVO</h2>
+                    <p class="text-slate-400 text-sm mt-2">Diferenciación conceptual crítica</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-12 relative z-10">
+                    <!-- Estado de la Cuestión -->
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3 text-blue-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                            <h4 class="text-lg font-bold tracking-wider">3. ESTADO DE LA CUESTIÓN</h4>
+                        </div>
+                        <p class="text-slate-300 text-sm leading-relaxed text-justify">
+                            <em class="text-white">Status Quaestionis</em>. Análisis exhaustivo sobre las discusiones académicas específicas de <strong>su objeto de estudio</strong>. Se centra en debates, autores y posturas existentes.
+                        </p>
+                        <a href="https://leo.uniandes.edu.co/estado-del-arte/" target="_blank" class="text-xs text-blue-400 hover:text-blue-300 border-b border-blue-400/30 pb-1 inline-block">
+                            Ver Documentación LEO Uniandes &rarr;
+                        </a>
+                    </div>
+
+                    <!-- Divider for desktop -->
+                    <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-px bg-slate-700 transform -translate-x-1/2"></div>
+
+                    <!-- Estado del Arte -->
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3 text-emerald-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                            <h4 class="text-lg font-bold tracking-wider">4. ESTADO DEL ARTE</h4>
+                        </div>
+                        <p class="text-slate-300 text-sm leading-relaxed text-justify">
+                            <em class="text-white">State of the Art</em>. Representa la frontera del conocimiento. Se refiere al nivel más alto de desarrollo técnico, tecnológico o teórico alcanzado globalmente en el campo general.
+                        </p>
+                        <a href="https://www.redalyc.org/pdf/3459/345945922011.pdf" target="_blank" class="text-xs text-emerald-400 hover:text-emerald-300 border-b border-emerald-400/30 pb-1 inline-block">
+                            Análisis Académico (Redalyc PDF) &rarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Fase 3: Formulación -->
+        <div class="bg-white border border-slate-200 shadow-lg relative overflow-hidden">
+            <div class="h-2 bg-red-700 w-full absolute top-0"></div>
+            <div class="p-8 md:p-12 flex flex-col md:flex-row gap-10 items-center">
+                
+                <div class="md:w-1/3 text-center md:text-left">
+                    <div class="inline-block p-3 bg-red-50 text-red-800 mb-4 rounded border border-red-100">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900 mb-2">5. FORMULACIÓN DEL PROBLEMA</h3>
+                    <p class="text-slate-500 text-sm">Definición operativa de la investigación.</p>
+                </div>
+
+                <div class="md:w-2/3 w-full">
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6 text-justify">
+                        Conversión de la situación problemática en una interrogante científica precisa, delimitada y soluble. Es el objetivo central hacia el cual se dirige el esfuerzo investigativo.
+                    </p>
+                    
+                    <div class="bg-slate-50 border border-slate-200 p-6 rounded-sm">
+                        <p class="text-xs font-bold text-slate-400 uppercase mb-3 tracking-widest">Matriz Sintáctica Sugerida</p>
+                        <div class="font-mono text-sm text-slate-700 leading-loose">
+                            ¿De qué manera influye <span class="bg-blue-100 text-blue-800 px-1 border-b-2 border-blue-300">[Variable Independiente]</span> 
+                            en <span class="bg-green-100 text-green-800 px-1 border-b-2 border-green-300">[Variable Dependiente]</span> 
+                            dentro del contexto de <span class="bg-purple-100 text-purple-800 px-1 border-b-2 border-purple-300">[Unidad de Análisis]</span> 
+                            durante <span class="bg-amber-100 text-amber-800 px-1 border-b-2 border-amber-300">[Temporalidad]</span>?
+                        </div>
+                    </div>
+
+                    <div class="mt-6 text-right">
+                         <a href="https://blogposgrado.ucontinental.edu.pe/como-plantear-problema-investigacion-guia" target="_blank" class="inline-flex items-center px-6 py-3 bg-red-800 hover:bg-red-700 text-white text-xs font-bold uppercase tracking-widest transition-colors shadow-sm">
+                            Ver Guía Avanzada
+                            <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-5xl mx-auto px-6 text-center md:text-left flex flex-col md:flex-row justify-between items-center gap-6">
+            <div>
+                <p class="text-sm font-serif italic mb-1">"La investigación es ver lo que todo el mundo ha visto, y pensar lo que nadie más ha pensado."</p>
+                <p class="text-xs text-slate-600 uppercase tracking-widest">— Albert Szent-Györgyi</p>
+            </div>
+            
+            <div class="flex flex-col items-end gap-2">
+                <span class="text-xs uppercase tracking-widest text-slate-500">Recursos Adicionales</span>
+                 <a href="https://apiperiodico.jalisco.gob.mx/api/sites/periodicooficial.jalisco.gob.mx/files/metodologia_de_la_investigacion_-_roberto_hernandez_sampieri.pdf" target="_blank" class="text-slate-300 hover:text-white text-sm flex items-center gap-2 transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                    Descargar Metodología de Hernández Sampieri (6ta Ed.)
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
